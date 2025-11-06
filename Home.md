@@ -4,16 +4,16 @@
 ## Version 1.0
 
 <div align="center">
-    auto;">
+    Imagen. qu epone el sanitario;">
 </div>
 
 
-**Universidad Cooperativa de Colombia**
+**Universidad Cooperativa de Colombia
 
 Área de Ingeniería de Software, Cuarto Semestre
 
 </div> 
-***
+
 
 ## Descripción
 
