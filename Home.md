@@ -8,7 +8,7 @@
 </div>
 
 
-**Universidad Cooperativa de Colombia
+**Universidad Cooperativa de Colombia**
 
 Área de Ingeniería de Software, Cuarto Semestre
 
